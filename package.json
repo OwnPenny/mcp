@@ -1,0 +1,47 @@
+{
+  "name": "@ownpenny/mcp",
+  "version": "1.2.0",
+  "description": "Official local stdio MCP server for OwnPenny Pro offline personal cash-flow & credit card ledger.",
+  "mcpName": "com.ownpenny/mcp",
+  "type": "module",
+  "license": "MIT",
+  "author": "Joyal Siby <support@ownpenny.com> (https://ownpenny.com)",
+  "homepage": "https://ownpenny.com/docs/ai-agents",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/OwnPenny/mcp.git"
+  },
+  "bugs": {
+    "url": "https://github.com/joyalsiby/OwnPenny/issues"
+  },
+  "keywords": [
+    "ownpenny",
+    "mcp",
+    "model-context-protocol",
+    "personal-finance",
+    "expense-tracker",
+    "credit-card",
+    "local-first",
+    "sqlite",
+    "ai-agent"
+  ],
+  "bin": {
+    "ownpenny-mcp": "./bin/ownpenny-mcp.mjs"
+  },
+  "files": [
+    "bin/",
+    "server.json",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "scripts": {
+    "start": "node ./bin/ownpenny-mcp.mjs",
+    "test": "node --test ./test/mcp.test.mjs"
+  }
+}
