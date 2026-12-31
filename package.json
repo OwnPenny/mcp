@@ -9,7 +9,7 @@
   "homepage": "https://ownpenny.com/docs/ai-agents",
   "repository": {
     "type": "git",
-    "url": "https://github.com/OwnPenny/mcp.git"
+    "url": "git+https://github.com/OwnPenny/mcp.git"
   },
   "bugs": {
     "url": "https://github.com/joyalsiby/OwnPenny/issues"
@@ -26,7 +26,7 @@
     "ai-agent"
   ],
   "bin": {
-    "ownpenny-mcp": "./bin/ownpenny-mcp.mjs"
+    "ownpenny-mcp": "bin/ownpenny-mcp.mjs"
   },
   "files": [
     "bin/",
