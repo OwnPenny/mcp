@@ -1,5 +1,7 @@
 # `@ownpenny/mcp`
 
+[![OwnPenny MCP server](https://glama.ai/mcp/servers/OwnPenny/mcp/badges/score.svg)](https://glama.ai/mcp/servers/OwnPenny/mcp)
+
 Official local stdio **Model Context Protocol (MCP)** server for **[OwnPenny](https://ownpenny.com)** — the fast, 100% offline personal cash-flow and credit card ledger.
 
 Connect **Claude Code**, **Claude Desktop**, **Antigravity**, **Cursor**, **Windsurf**, **Hermes**, or any stdio MCP client directly to your local OwnPenny Pro vault over `127.0.0.1` with Bearer token auth, deletion-approval guardrails, and 1-click Undo.
@@ -60,4 +62,5 @@ npx skills add OwnPenny/skills
 
 - **Website:** [https://ownpenny.com](https://ownpenny.com)
 - **AI & Agents Guide:** [https://ownpenny.com/docs/ai-agents](https://ownpenny.com/docs/ai-agents)
+- **Glama MCP Listing:** [https://glama.ai/mcp/servers/OwnPenny/mcp](https://glama.ai/mcp/servers/OwnPenny/mcp)
 - **Issues & Support:** [https://github.com/joyalsiby/OwnPenny/issues](https://github.com/joyalsiby/OwnPenny/issues) · `support@ownpenny.com`
